@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002108-B3B7-MinimumConvexSubsetLogarithmicRatioConverges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c34a7affd4fbc767dcc8cbdac11e34011c5099c64f92ae835b4d61a25f38b89f",
+      "source": {
+        "revision": "927595d0f7c52ae480d2e6fe08ced71a432fcb86",
+        "path": "README.md",
+        "sha256": "336a04aef0cd4bab7aa1172f52ae0ac316eb823ccc33a3bcd2a4a04df24525fb",
+        "authors": [
+          "Paul Erdős",
+          "J. Hammer"
+        ],
+        "locator": "Er78c, printed p. 52, final paragraph beginning “A few days ago in conversation with J. Hammer”, and printed p. 53, display after “Probably there is a constant c so that” following the proof of equation (2).",
+        "prior_credit": "Paul Erdős records the joint question with J. Hammer and gives two-sided exponential bounds in equation (2). The convergence prediction follows the proof of those bounds. Erdős 与 J. Hammer 共同提出计数问题。Erdős 在式（2）给出双边指数界，并在证明之后提出收敛猜想。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For an admissible point set $P$, count each subset $S\\subseteq P$ in convex position once, summing over all sizes. Put\n\n$$N(P)=\\sum_{k=0}^{|P|}\\#\\{S\\subseteq P:|S|=k,\\ S\\text{ is in convex position}\\},\\qquad f(n)=\\min_{P}N(P),$$\n\nwhere the minimum ranges over all admissible sets of exactly $n$ points. Does there exist a real constant $c$ such that\n\n$$\\lim_{n\\to\\infty}\\frac{\\log f(n)}{(\\log n)^2}=c\\,?$$",
+          "title": "Does the normalized logarithm of the minimum convex-position subset count converge? (Erdős Problem 838)",
+          "value": "The proposition asks whether the logarithm of the smallest possible count has a limiting leading coefficient on the squared logarithmic scale. A proof or a refutation decides convergence of that sequence."
+        },
+        "zh": {
+          "statement": "给定符合条件的点集 $P$，对其中每个处于凸位置的子集 $S\\subseteq P$ 计数一次，并对所有子集大小求和。令\n\n$$N(P)=\\sum_{k=0}^{|P|}\\#\\{S\\subseteq P:|S|=k,\\ S\\text{ 处于凸位置}\\},\\qquad f(n)=\\min_{P}N(P),$$\n\n其中最小值取遍恰有 $n$ 个点且符合条件的所有点集。是否存在实常数 $c$，使得\n\n$$\\lim_{n\\to\\infty}\\frac{\\log f(n)}{(\\log n)^2}=c\\,?$$",
+          "title": "凸位置子集最小数量的归一化对数是否收敛？（Erdős 第 838 题）",
+          "value": "命题把问题固定为最小计数的对数在对数平方尺度上是否有极限首项系数。证明或否证可判定该数列是否收敛。"
+        }
+      }
+    }
+  }
 }
